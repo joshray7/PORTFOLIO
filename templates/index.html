@@ -389,6 +389,13 @@ body::before {
 .footer .list li a:hover { color: var(--cyan); border-bottom-color: var(--cyan); }
 .footer .copyright { margin-top: 1.2rem; text-align: center; font-size: 0.68rem; letter-spacing: 2px; color: var(--muted); }
 
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
 /* ── Scroll reveal ─────────────────────────────────── */
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
@@ -493,10 +500,6 @@ body::before {
       </div>
     </div>
 
-    <div class="img-box float">
-      <div class="avatar-placeholder">JR</div>
-    </div>
-
     <div class="scroll-hint">
       <div class="scroll-line"></div>
       <span>Scroll</span>
@@ -590,8 +593,8 @@ body::before {
       <a href="https://wa.me/2349139382808"><i class="fab fa-whatsapp"></i></a>
       <a href="https://www.linkedin.com/in/joshua-raymond" target="_blank"><i class="fab fa-linkedin"></i></a>
       <a href="https://github.com/joshray7" target="_blank"><i class="fab fa-github"></i></a>
-      <a href="https://www.instagram.com/josh7.dev" target="_blank"><i class="fab fa-instagram"></i></a>
-      <a href="https://www.youtube.com/@josh7.dev" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.instagram.com/joshray7.dev" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/@joshray7.dev" target="_blank"><i class="fab fa-youtube"></i></a>
     </div>
     <ul class="list">
       <li><a href="#Home1">Home</a></li>
@@ -600,7 +603,7 @@ body::before {
       <li><a href="#contact1">Contact</a></li>
       <li><a href="{{ url_for('static', filename='files/Josh.pdf') }}" download>Resume</a></li>
     </ul>
-    <p class="copyright">© 2025 JOSH RAYMOND</p>
+    <p class="copyright">© 2026 JOSH RAYMOND</p>
   </footer>
 
   <script>
